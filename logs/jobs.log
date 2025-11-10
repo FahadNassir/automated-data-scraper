@@ -1,0 +1,41 @@
+2025-11-08 11:27:03,153 -WARNING - No jobs found for the given feed
+2025-11-08 11:27:03,154 -ERROR - Failed to fetch RSS feed
+2025-11-08 11:27:03,204 -INFO - 2jobs saved to /home/fahad/Desktop/job tracker/data/jobs.docx successfully
+2025-11-08 11:38:39,146 -INFO - jobs fetched successfully
+2025-11-08 11:38:39,172 -INFO - 2 jobs saved to /home/fahad/Desktop/job tracker/data/jobs.docx successfully
+2025-11-08 11:39:15,526 -INFO - jobs fetched successfully
+2025-11-08 11:39:15,553 -INFO - 0 jobs saved to /home/fahad/Desktop/job tracker/data/jobs.docx successfully
+2025-11-08 11:39:51,823 -INFO - jobs fetched successfully
+2025-11-08 11:39:51,861 -INFO - 0 jobs saved to /home/fahad/Desktop/job tracker/data/jobs.docx successfully
+2025-11-08 11:40:09,867 -INFO - jobs fetched successfully
+2025-11-08 11:40:09,894 -INFO - 0 jobs saved to /home/fahad/Desktop/job tracker/data/jobs.docx successfully
+2025-11-08 11:46:04,825 -INFO - jobs fetched successfully
+2025-11-08 11:46:04,861 -INFO - 0 jobs saved to /home/fahad/Desktop/job tracker/data/jobs.docx successfully
+2025-11-08 11:46:25,110 -INFO - jobs fetched successfully
+2025-11-08 11:46:25,134 -INFO - 2 jobs saved to /home/fahad/Desktop/job tracker/data/jobs.docx successfully
+2025-11-08 11:50:50,520 -WARNING - No jobs found in feed: https://remotive.com/remote-job/feed
+2025-11-08 11:51:09,784 -WARNING - No jobs found in feed: https://remotive.com/remote-job/feed
+2025-11-08 11:51:09,820 -INFO - 0 jobs saved to /home/fahad/Desktop/job tracker/data/jobs.docx successfully
+2025-11-08 11:51:46,341 -WARNING - No jobs found in feed: https://remotive.com/remote-job/feed
+2025-11-08 11:51:54,965 -INFO - 2 jobs saved to /home/fahad/Desktop/job tracker/data/jobs.docx successfully
+2025-11-08 17:10:26,138 -INFO - Fetched 44 jobs from feed successfully
+2025-11-08 17:10:26,144 -INFO - 2 jobs saved to CSV at ../data/jobs.csv
+2025-11-08 17:10:26,168 -INFO - 2 jobs saved to Word document at /home/fahad/Desktop/job tracker/data/jobs.docx
+2025-11-08 21:09:46,655 -INFO - Fetched 32 jobs from feed successfully
+2025-11-08 21:09:46,666 -INFO - 4 jobs saved to CSV at ../data/jobs.csv
+2025-11-08 21:09:46,704 -INFO - 4 jobs saved to Word document at /home/fahad/Desktop/job tracker/data/jobs.docx
+2025-11-08 21:15:05,649 -INFO - Fetched 32 jobs from feed successfully
+2025-11-08 21:15:05,658 -INFO - 4 jobs saved to CSV at ../data/jobs.csv
+2025-11-08 21:15:05,682 -INFO - 4 jobs saved to Word document at /home/fahad/Desktop/job tracker/data/jobs.docx
+2025-11-08 21:19:02,782 -INFO - Fetched 32 jobs from feed successfully
+2025-11-08 21:19:02,792 -INFO - 3 jobs saved to CSV at ../data/jobs.csv
+2025-11-08 21:19:02,827 -INFO - 3 jobs saved to Word document at /home/fahad/Desktop/job tracker/data/jobs.docx
+2025-11-08 21:44:32,285 -INFO - Fetched 32 jobs from feed successfully
+2025-11-08 21:44:32,293 -INFO - 3 jobs saved to CSV at ../data/jobs.csv
+2025-11-08 21:44:32,317 -INFO - 3 jobs saved to Word document at /home/fahad/Desktop/job tracker/data/jobs.docx
+2025-11-08 21:44:43,473 -INFO - Fetched 32 jobs from feed successfully
+2025-11-08 21:44:43,483 -INFO - 3 jobs saved to CSV at ../data/jobs.csv
+2025-11-08 21:44:43,520 -INFO - 3 jobs saved to Word document at /home/fahad/Desktop/job tracker/data/jobs.docx
+2025-11-08 21:55:14,561 -INFO - Fetched 32 jobs from feed successfully
+2025-11-08 21:55:14,568 -INFO - 3 jobs saved to CSV at ../data/jobs.csv
+2025-11-08 21:55:14,594 -INFO - 3 jobs saved to Word document at /home/fahad/Desktop/job tracker/data/jobs.docx
